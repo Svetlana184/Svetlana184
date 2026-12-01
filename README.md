@@ -1,4 +1,7 @@
 ## Hi, I am Korushka
+```
+I am a junior QA engineer, finishing college with a degree in IT. I learn quickly and am open to new opportunities and projects
+```
 
 <img src="https://github.com/Svetlana184/Svetlana184/blob/main/pics/me.jpg" width="50%" alt="Picture of me:3">
 
