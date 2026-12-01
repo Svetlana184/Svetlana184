@@ -32,9 +32,15 @@ const currently_learning = ["Python", "Automated Testing"];
 const jobs = [
     freeFrogTech: {
         company: "FreeFrog.tech",
-        role: "frontend developer & mobile developer",
+        projectName: "ENot",
+        role: "frontend developer with QA responsibilities",
         employmentDates: "November 2025 - July 2026",
         responsibilities: [
+            "Developing new features according to requirements and Figma designs",
+            "Fixing bugs in implemented functionality",
+            "Identifying bugs on the website",
+            "Writing task descriptions and bug reports in Redmine",
+            "Collaborating with backend developers and managers"
         ]
     }
 ];
