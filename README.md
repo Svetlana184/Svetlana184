@@ -4,7 +4,6 @@
 
 ## My skills
 ```
-console.log("Hi, I`m Korushka!");
 const skills = {
     languages: ["C#", "Typescript"],
     ide: ["Vs Code", "Visual Studio", "Android Studio"],
@@ -25,5 +24,21 @@ const currently_learning = ["Python", "Automated Testing"];
 7. Autotests
 
 ## My projects & experience
+```
+const jobs = [
+    freeFrogTech: {
+        company: "FreeFrog.tech",
+        role: "frontend developer & mobile developer",
+        employmentDates: "November 2025 - July 2026",
+        responsibilities: [
+        ]
+    }
+];
+```
 
 ## Social media
+```
+const socials = {
+    telegram: "@elves_suck"
+};
+```
